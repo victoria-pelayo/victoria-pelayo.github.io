@@ -13,7 +13,7 @@ profile:
     <p>Faculty of Sciences</p>
     <p>Universidad Autónoma de Madrid</p>
     <p>Madrid, Spain</p>
-    <p><a href="mailto:victoria.pelayo@uam.es">victoria.pelayo@uam.es</a></p>
+    <p><a href="mailto:victoria.pelayo[at]uam.es">victoria.pelayo@uam.es</a></p>
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: false # includes social icons at the bottom of the page
