@@ -25,41 +25,41 @@
 @use "typograms";
 
 /* Personal colour palette */
+/* Purple and sage green palette */
 
 :root,
 html[data-theme="light"] {
-  --global-bg-color: #F6F2E9;
-  --global-text-color: #38353F;
-  --global-text-color-light: #6D657D;
-  --global-theme-color: #55458F;
-  --global-hover-color: #8075B5;
-  --global-divider-color: #EAE3D7;
-  --global-card-bg-color: #EDE9F4;
-  --global-footer-bg-color: #D9D5EA;
-  --global-footer-text-color: #353052;
-  --global-footer-link-color: #55458F;
+  --global-divider-color: #91A88C;
+  --global-hover-color: #52705D;
+  --global-card-bg-color: #E3E9DC;
+  --global-footer-bg-color: #E3E9DC;
+  --global-footer-text-color: #52705D;
 }
 
-/* Headings */
+/* Green section headings */
 
-h1, h2, h3, h4 {
-  font-family: Georgia, serif;
+h2, h3, h4 {
+  color: #52705D;
 }
 
-html:not([data-theme="dark"]) {
-  h1, h2, h3, h4 {
-    color: #353052;
-  }
-}
-
-/* Navigation bar */
+/* Green navigation details */
 
 .navbar {
-  background-color: var(--global-bg-color);
-  box-shadow: none;
-  border-bottom: 1px solid var(--global-divider-color);
+  border-bottom: 1px solid #91A88C;
 }
 
+/* Green text selection */
+
+::selection {
+  background: #E3E9DC;
+  color: #353052;
+}
+
+/* Green link hover */
+
+a:hover {
+  color: #52705D;
+}
 /* Profile picture */
 
 .profile img {
