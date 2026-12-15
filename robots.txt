@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://victoria-pelayo.github.io/sitemap.xml
