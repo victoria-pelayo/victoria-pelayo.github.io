@@ -107,3 +107,39 @@ h3 {
   background: #D9D5EA;
   color: #353052;
 }
+
+
+/* Green accents */
+
+:root,
+html[data-theme="light"] {
+  --global-hover-color: #52705D;
+  --global-divider-color: #91A88C;
+  --global-footer-bg-color: #E3E9DC;
+  --global-footer-text-color: #52705D;
+  --global-card-bg-color: #E3E9DC;
+}
+
+html:not([data-theme="dark"]) {
+  h2, h3, h4 {
+    color: #52705D;
+  }
+}
+
+.navbar {
+  border-bottom: 2px solid #91A88C !important;
+}
+
+footer {
+  background-color: #E3E9DC !important;
+  color: #52705D !important;
+}
+
+a:hover {
+  color: #52705D !important;
+}
+
+::selection {
+  background: #E3E9DC;
+  color: #353052;
+}
