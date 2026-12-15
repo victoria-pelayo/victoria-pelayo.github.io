@@ -74,6 +74,34 @@ a {
 
 /* Selected text */
 
+
+/* Font sizes */
+
+body {
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+.navbar {
+  font-size: 17px;
+}
+
+h1 {
+  font-size: 2.6rem;
+}
+
+h2 {
+  font-size: 1.9rem;
+}
+
+h3 {
+  font-size: 1.5rem;
+}
+
+.profile .more-info {
+  font-size: 15px;
+}
+
 ::selection {
   background: #D9D5EA;
   color: #353052;
