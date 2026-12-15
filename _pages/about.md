@@ -31,3 +31,7 @@ latest_posts:
 
 Hi, I am a 3rd year PhD student at Universidad Autónoma de Madrid. My research interests lie at the intersection of Riemannian geometry, metric geometry, and high-dimensional convex geometry. She is particularly interested in concentration of measure phenomena, and the role of symmetry in geometric problems.
 
+...
+
+🚧 **Under construction** 🏗️
+
