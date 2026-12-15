@@ -9,7 +9,7 @@ profile:
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-     <p>Office 413, Module 17</p>
+    <p>Office 413, Module 17</p>
     <p>Faculty of Sciences</p>
     <p>Universidad Autónoma de Madrid</p>
     <p>Madrid, Spain</p>
